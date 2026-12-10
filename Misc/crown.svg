@@ -17,10 +17,10 @@
    <path transform="translate(199,187)" d="M-119,0A119,112,0,1,0,119,0A119,112,0,1,0,-119,0M-159,0A159,150,0,1,0,159,0A159,150,0,1,0,-159,0" style="stroke: black; stroke-width: 4; stroke-dasharray: 3, 3; fill: white;"></path>
   </g>
   <g>
-   <path transform="translate(199,187)" d="M57,-53A80,75,0,1,0,57,53L84,79A119,112,0,1,1,84,-79Z" style="stroke: black; stroke-width: 1; fill: url(#pat_3010_38);"></path>
+   <path transform="translate(199,187)" d="M57,53A80,75,0,1,1,57,-53L84,-79A119,112,0,1,0,84,79Z" style="stroke: black; stroke-width: 1; fill: url(#pat_3010_38);"></path>
   </g>
   <g>
-   <path transform="translate(199,187)" d="M57,53A80,75,0,0,0,57,-53L84,-79A119,112,0,0,1,84,79Z" style="stroke: black; stroke-width: 1; fill: url(#pat_3025_50);"></path>
+   <path transform="translate(199,187)" d="M57,-53A80,75,0,0,1,57,53L84,79A119,112,0,0,0,84,-79Z" style="stroke: black; stroke-width: 1; fill: url(#pat_3025_50);"></path>
   </g>
   <g>
    <path transform="translate(199,187)" d="M-80,0A80,75,0,1,0,80,0A80,75,0,1,0,-80,0Z" style="stroke: black; stroke-width: 1; fill: url(#pat_3008_4);"></path>
